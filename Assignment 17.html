@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<head>
+    <title>Form</title>
+</head>
+<body>
+    <form action="/action.php">
+        <input type="text" name="name" pattern="Full name" required pattern="[A-Za-z]+" placeholder="Full name"><br><br>
+        <input type="email" name="email" placeholder="you@college.edu" required><br><br>
+        <input type="tel" name="mobile" placeholder="10-digit mobile" required pattern="[0-9]{10}" title="Enter exactly 10 digits"><br><br>
+        <input type="password" name="password" placeholder="min 6 char" required minimum length="6"><br><br>
+        <input type="number" name="age" placeholder="age" required min="17" max="30"><br><br>
+        <button type="submit">Register</button>
+    </form>
+</body>
+</html>
